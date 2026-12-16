@@ -1,0 +1,5 @@
+# Never commit live tokens or real environment exports
+*.env
+.env*
+.DS_Store
+Thumbs.db
